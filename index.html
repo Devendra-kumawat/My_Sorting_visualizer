@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="header">Sorting Visualizer</div>
+
+  <div class="controls">
+    <label>
+      Array Size
+      <input type="number" id="size" min="5" max="60" value="10">
+    </label>
+
+    <label>
+      Algorithm
+      <select id="algorithm">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+        <option value="heap">Heap Sort</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- Manual input box -->
+  <div class="manual-input">
+    <input type="text" id="manualArray"
+      placeholder="Enter numbers separated by comma (e.g. 10,25,7)">
+  </div>
+
+  <div id="bars"></div>
+
+  <div class="buttons">
+    <button onclick="generateRandomArray()">Random Array</button>
+    <button onclick="generateManualArray()">Manual Input</button>
+    <button onclick="startSort()">Sort</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
